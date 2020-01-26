@@ -3,8 +3,9 @@ January 29, 2020
 
 Agenda:
 
-1. Introductions and updates about what are people presently working on.
-1. February meeting agenda.
-1. Can we outline the informatics goals for TPT?
+1. Introductions
+1. Update from everyone about what they are working on for TPT
+1. February Chicago workshop agenda
+1. Can we outline the overall informatics goals for TPT?
 
 
